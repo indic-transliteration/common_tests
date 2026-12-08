@@ -164,6 +164,11 @@
       "dev": "कॉफी ऍक ऑक",
       "optitrans": "koaphI eaka oaka",
       "nonSupportingPrograms": "scala/indic-transliteration"
+    },
+    {
+      "description": "Avestan writes every vowel: a consonant gets one inherent a (𐬀), none before a vowel sign or virama",
+      "dev": "कमलम् अग्निः क्षत्रं ज्ञानम्",
+      "avestan": "𐬐𐬀𐬨𐬀𐬮𐬀𐬨 𐬀𐬔𐬥𐬌𐬵 𐬐𐬴𐬀𐬙𐬭𐬀𐬩 𐬘𐬦𐬁𐬥𐬀𐬨"
     }
   ],
   "dravidian_tests": [
