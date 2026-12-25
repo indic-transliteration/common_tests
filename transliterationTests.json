@@ -99,6 +99,11 @@
       "assamese": "অঁঅল়া",
       "bengali": "অঁঅল়া",
       "gurmukhi": "ਅਁਅਲ਼ਾ"
+    },
+    {
+      "description": "Modi keeps short and long i and u, and the vocalic vowels, apart (𑘂/𑘃, 𑘄/𑘅, 𑘆), and has its own dandas",
+      "dev": "दिन दीन। कुल कूल। इति ईश उदक ऊन। हरि हरी कृति ऋषि कॢप्त ॠ ऌ ॡ॥",
+      "modi": "𑘟𑘱𑘡 𑘟𑘲𑘡𑙁 𑘎𑘳𑘩 𑘎𑘴𑘩𑙁 𑘂𑘝𑘱 𑘃𑘫 𑘄𑘟𑘎 𑘅𑘡𑙁 𑘮𑘨𑘱 𑘮𑘨𑘲 𑘎𑘵𑘝𑘱 𑘆𑘬𑘱 𑘎𑘷𑘢𑘿𑘝 𑘇 𑘈 𑘉𑙂"
     }
   ],
   "to_devanaagarii": [
